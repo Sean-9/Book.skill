@@ -1,6 +1,6 @@
-# book.skill
-
 <div align="center">
+
+# Book.skill
 
 **蒸馏精华 · 引导练习 · 记录收获 · 检验理解**
 
